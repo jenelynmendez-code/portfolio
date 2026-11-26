@@ -338,7 +338,7 @@ export default function Home() {
       </section>
 
       <footer className="wrap footer">
-        <span>© {new Date().getFullYear()} {profile.name}. All rights reserved.</span>
+        <span>© 2026 {profile.name}. All rights reserved.</span>
         <span>Made with <i aria-label="love">♥</i> by {profile.name}</span>
       </footer>
     </main>

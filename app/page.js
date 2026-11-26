@@ -12,7 +12,7 @@ const profile = {
   cv: "/cv.pdf", // put your CV in the public folder as cv.pdf
   aboutTitle: "I'm passionate about creating digital solutions",
   about:
-    "I'm learning to build clean, simple apps with Next.js, Firebase and Android Studio. Replace this with your own story: your school, what you're studying and what you want to build next.",
+    "Hi, I'm Jenelyn Mendez. I'm taking up BSIT at Holy Cross of Davao College and I'm now in my 2nd year. I started with HTML, CSS and JavaScript, then moved on to Next.js and Android with Firebase.",
   email: "you@example.com",
   location: "Your city, Country",
   github: "https://github.com/your-username",
@@ -25,7 +25,7 @@ const techs = ["html", "css", "js", "react", "next", "git"];
 
 const stats = [
   { icon: "calendar", value: "1+", label: "Years coding" },
-  { icon: "code", value: "3", label: "Projects built" },
+  { icon: "code", value: "4", label: "Projects built" },
   { icon: "grid", value: "7", label: "Technologies used" },
   { icon: "star", value: "100%", label: "Effort on every project" },
 ];

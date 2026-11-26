@@ -13,12 +13,12 @@ const profile = {
   aboutTitle: "I'm passionate about creating digital solutions",
   about:
     "Hi, I'm Jenelyn Mendez. I'm taking up BSIT at Holy Cross of Davao College and I'm now in my 2nd year. I started with HTML, CSS and JavaScript, then moved on to Next.js and Android with Firebase.",
-  email: "you@example.com",
-  location: "Your city, Country",
-  github: "https://github.com/your-username",
-  linkedin: "https://linkedin.com/in/your-username",
+  email: "jenelynmendez546643@gmail.com",
+  location: "Davao City, Philippines",
+  github: "https://github.com/jenelynmendez-code",
+  linkedin: "", // add your LinkedIn link here when you have one
   currently:
-    "Building this portfolio and an Android app with Firebase login. Next up: more Next.js projects.",
+    "I'm a 2nd year BSIT student building websites and apps. Right now I'm working on this portfolio and learning more Next.js. Next up: more projects!",
 };
 
 const techs = ["html", "css", "js", "react", "next", "git"];
@@ -26,7 +26,7 @@ const techs = ["html", "css", "js", "react", "next", "git"];
 const stats = [
   { icon: "calendar", value: "1+", label: "Years coding" },
   { icon: "code", value: "4", label: "Projects built" },
-  { icon: "grid", value: "7", label: "Technologies used" },
+  { icon: "grid", value: "9", label: "Technologies used" },
   { icon: "star", value: "100%", label: "Effort on every project" },
 ];
 
@@ -173,36 +173,35 @@ export default function Home() {
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a className="btn solid small" href={`mailto:${profile.email}`}>
-          Hire me <Icon name="arrow" />
-        </a>
+        {/* spacer keeps the nav centered now that the Hire me button is gone */}
+        <span aria-hidden="true" />
       </header>
 
       {/* ---------- Hero ---------- */}
-<section className="wrap hero">
-  <div className="hero-text">
-    <span className="badge"><i />{profile.badge}</span>
-    <h1>
-      Hi, I&apos;m <span className="hl">{profile.name}</span>
-      <br />
-      I build things for the web.
-    </h1>
-    <p className="lead">{profile.intro}</p>
-    <div className="actions">
-      <a className="btn solid" href="#projects">
-        View my work <Icon name="arrow" />
-      </a>
-      <a className="btn ghost" href={profile.cv} download>
-        Download CV
-      </a>
-    </div>
-    <p className="mini">Technologies I work with</p>
-    <ul className="techs">
-      {techs.map((t, i) => (
-        <li key={t} className={`tc${i % 6}`}><TechIcon name={t} /></li>
-      ))}
-    </ul>
-  </div>
+      <section className="wrap hero">
+        <div className="hero-text">
+          <span className="badge"><i />{profile.badge}</span>
+          <h1>
+            Hi, I&apos;m <span className="hl">{profile.name}</span>
+            <br />
+            I build things for the web.
+          </h1>
+          <p className="lead">{profile.intro}</p>
+          <div className="actions">
+            <a className="btn solid" href="#projects">
+              View my work <Icon name="arrow" />
+            </a>
+            <a className="btn ghost" href={profile.cv} download>
+              Download CV
+            </a>
+          </div>
+          <p className="mini">Technologies I work with</p>
+          <ul className="techs">
+            {techs.map((t, i) => (
+              <li key={t} className={`tc${i % 6}`}><TechIcon name={t} /></li>
+            ))}
+          </ul>
+        </div>
 
         <div className="visual">
           {/* decorative shapes */}
@@ -335,7 +334,9 @@ export default function Home() {
           <p className="label">Follow me</p>
           <div className="socials">
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Icon name="github" /></a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><b>in</b></a>
+            {profile.linkedin && (
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><b>in</b></a>
+            )}
             <a href={`mailto:${profile.email}`} aria-label="Email"><Icon name="mail" /></a>
           </div>
           <p className="contact-line"><Icon name="mail" /> <a href={`mailto:${profile.email}`}>{profile.email}</a></p>

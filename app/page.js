@@ -51,14 +51,20 @@ const projects = [
   },
   {
     title: "This portfolio",
-    description: "A personal site built with Next.js, with a grid that lights up under your cursor.",
-    image: "",
+    description: "My personal site made with Next.js. The grid in the background lights up when you move your mouse.",
+    image: "/projects/portfolio.jpg",
+    link: "https://portfolio-livid-zeta-sf4enbos5l.vercel.app",
+  },
+  {
+    title: "Manga Barcelona App Design",
+    description: "A manga reading app I designed in Figma. It has a login page, library, search, history and settings screens.",
+    image: "/projects/manga-app.jpg",
     link: "",
   },
   {
-    title: "Your next project",
-    description: "Copy a block in page.js to add a project here.",
-    image: "",
+    title: "CINEMAX Booking Site",
+    description: "A movie ticket booking website with a sign in page and a home page for browsing films. Made with HTML and CSS.",
+    image: "/projects/cinemax.jpg",
     link: "",
   },
 ];

@@ -43,11 +43,11 @@ const skills = [
 ];
 
 const projects = [
-  {
-    title: "Firebase Auth App",
-    description: "Android app with register, login and logout using Firebase Authentication.",
-    image: "",
-    link: "",
+        {
+    title: "Burger Hauz",
+    description: "A burger restaurant website with a hero section and a menu page. Deployed on Vercel.",
+    image: "/projects/burger-hauz.png",
+    link: "https://burgerhauz.vercel.app/",
   },
   {
     title: "This portfolio",

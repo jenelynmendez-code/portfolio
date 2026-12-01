@@ -46,7 +46,7 @@ const projects = [
         {
     title: "Burger Hauz",
     description: "A burger restaurant website with a hero section and a menu page. Deployed on Vercel.",
-    image: "/projects/burger-hauz.png",
+    image: "/projects/burger-hauz-new.png",
     link: "https://burgerhauz.vercel.app/",
   },
   {
@@ -61,11 +61,11 @@ const projects = [
     image: "/projects/manga-app.png",
     link: "https://www.figma.com/proto/bFZHUqLWdn2huvgQtwQPnq/Mendez_Act-1?node-id=1-2&starting-point-node-id=13%3A12&t=S97Nzsc6r5kmmccz-1",
   },
-  {
+    {
     title: "CINEMAX Booking Site",
     description: "A movie ticket booking website with a sign in page and a home page for browsing films. Made with HTML and CSS.",
-    image: "/projects/cinemax.jpg",
-    link: "",
+    image: "/projects/cinemax.png",
+    link: "/cinemax/index.html",
   },
 ];
 const figmaUrl =

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CINEMAX — Book Your Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <div id="page-login" class="page active">
+    <div class="auth-wrap">
+      <div class="auth-left">
+        <div class="auth-film-strip"></div>
+        <div class="auth-deco auth-deco-1"></div>
+        <div class="auth-deco auth-deco-2"></div>
+        <div class="auth-deco auth-deco-3"></div>
+        <div class="auth-logo-wrap">
+          <span class="auth-logo">CINE<span>MAX</span></span>
+          <span class="auth-tagline">Premium Cinema Experience</span>
+        </div>
+        <div class="auth-quote">
+          <p>"Cinema is a mirror by which we often see ourselves."</p>
+          <cite>— Martin Scorsese</cite>
+        </div>
+      </div>
+      <div class="auth-right">
+        <div class="auth-form-box">
+          <div class="auth-eyebrow">Welcome Back</div>
+          <h1 class="auth-heading">Sign In<br>to Your Account</h1>
+          <p class="auth-sub">New here? <a onclick="showPage('page-signup')">Create a free account →</a></p>
+          <div class="field"><label>Email Address</label><input type="email" id="login-email" placeholder="you@example.com"></div>
+          <div class="field"><label>Password</label><input type="password" id="login-password" placeholder="••••••••"></div>
+          <button class="btn-red" onclick="doLogin()">Sign In</button>
+          <div class="auth-divider">or</div>
+          <button class="btn-outline" onclick="guestLogin()">Continue as Guest</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIGNUP -->
+  <div id="page-signup" class="page">
+    <div class="auth-wrap">
+      <div class="auth-left">
+        <div class="auth-film-strip"></div>
+        <div class="auth-deco auth-deco-1"></div>
+        <div class="auth-deco auth-deco-2"></div>
+        <div class="auth-deco auth-deco-3"></div>
+        <div class="auth-logo-wrap">
+          <span class="auth-logo">CINE<span>MAX</span></span>
+          <span class="auth-tagline">Premium Cinema Experience</span>
+        </div>
+        <div class="auth-quote">
+          <p>"Every movie is a puzzle, and the audience gets to play."</p>
+          <cite>— Christopher Nolan</cite>
+        </div>
+      </div>
+      <div class="auth-right">
+        <div class="auth-form-box">
+          <div class="auth-eyebrow">Get Started</div>
+          <h1 class="auth-heading">Create Your<br>Account</h1>
+          <p class="auth-sub">Already a member? <a onclick="showPage('page-login')">Sign in →</a></p>
+          <div class="field"><label>Full Name</label><input type="text" id="signup-name" placeholder="Your Name"></div>
+          <div class="field"><label>Email Address</label><input type="email" id="signup-email" placeholder="you@example.com"></div>
+          <div class="field"><label>Password</label><input type="password" id="signup-password" placeholder="At least 6 characters"></div>
+          <button class="btn-red" onclick="doSignup()">Create Account</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div id="page-home" class="page">
+    <nav>
+      <div class="nav-logo" onclick="showPage('page-home')">CINE<span>MAX</span></div>
+      <div class="nav-center">
+        <div class="nav-link active">Now Showing</div>
+        <div class="nav-link" onclick="document.getElementById('coming-soon').scrollIntoView({behavior:'smooth'})">Coming Soon</div>
+        <div class="nav-link">Cinemas</div>
+        <div class="nav-link" onclick="showPage('page-profile')">My Tickets</div>
+      </div>
+      <div class="nav-right">
+        <div class="nav-avatar" id="nav-av" onclick="showPage('page-profile')">U</div>
+        <button class="nav-btn-logout" onclick="doLogout()">Logout</button>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-backdrop"></div>
+      <div class="hero-stripes"></div>
+      <div class="hero-content">
+        <div class="hero-badge">Now Screening</div>
+        <h1 class="hero-title">
+          <span class="outline">FEEL THE</span>
+          <span class="accent">MAGIC</span>
+          <span>OF CINEMA</span>
+        </h1>
+        <p class="hero-desc">Book your seats for the latest blockbusters and timeless classics. Premium sound, stunning visuals, unforgettable moments.</p>
+        <div class="hero-ctas">
+          <button class="cta-primary" onclick="document.querySelector('.section').scrollIntoView({behavior:'smooth'})">Browse Films</button>
+          <button class="cta-secondary">▶ Watch Trailers</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num">240+</span><span class="stat-lbl">Films Monthly</span></div>
+        <div class="stat-item"><span class="stat-num">12</span><span class="stat-lbl">Screens</span></div>
+        <div class="stat-item"><span class="stat-num">4K</span><span class="stat-lbl">Ultra HD</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="featured-strip" id="featured-strip"></div>
+      <div class="sec-header">
+        <div><div class="sec-eyebrow">In Theaters</div><div class="sec-title">Now Showing</div></div>
+        <button class="see-all-btn">View All Films</button>
+      </div>
+      <div class="movies-grid" id="movies-grid"></div>
+    </div>
+
+    <div class="section section-alt" id="coming-soon">
+      <div class="sec-header">
+        <div><div class="sec-eyebrow">On the Horizon</div><div class="sec-title">Coming Soon</div></div>
+      </div>
+      <div class="movies-grid" id="upcoming-grid"></div>
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <div id="page-profile" class="page">
+    <nav>
+      <div class="nav-logo" onclick="showPage('page-home')">CINE<span>MAX</span></div>
+      <div class="nav-center">
+        <div class="nav-link" onclick="showPage('page-home')">Now Showing</div>
+        <div class="nav-link active">My Tickets</div>
+      </div>
+      <div class="nav-right">
+        <div class="nav-avatar" id="nav-av-2">U</div>
+        <button class="nav-btn-logout" onclick="doLogout()">Logout</button>
+      </div>
+    </nav>
+    <div class="profile-layout">
+      <div>
+        <div class="profile-sidebar">
+          <div class="p-avatar" id="p-avatar">U</div>
+          <div class="p-name" id="p-name">Guest</div>
+          <div class="p-email" id="p-email">guest@cinemax.com</div>
+          <div class="p-stats">
+            <div class="p-stat"><span class="p-stat-num" id="p-booked">0</span><span class="p-stat-lbl">Booked</span></div>
+            <div class="p-stat"><span class="p-stat-num" id="p-watched">0</span><span class="p-stat-lbl">Watched</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="margin-bottom:24px"><div class="sec-eyebrow">History</div><div class="sec-title">My Bookings</div></div>
+        <div id="bookings-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKING MODAL -->
+  <div id="modal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-top">
+        <div class="modal-top-left">
+          <div class="modal-movie-icon" id="m-icon">🎬</div>
+          <div>
+            <div class="modal-movie-name" id="m-title">Movie</div>
+            <div class="modal-movie-sub" id="m-sub">Select your experience</div>
+          </div>
+        </div>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="step-bar">
+        <div class="step-tab active" id="st1"><span class="step-num">1</span>Showtime</div>
+        <div class="step-tab" id="st2"><span class="step-num">2</span>Seats</div>
+        <div class="step-tab" id="st3"><span class="step-num">3</span>Snacks</div>
+        <div class="step-tab" id="st4"><span class="step-num">4</span>Review</div>
+      </div>
+      <div class="modal-body">
+        <div class="booking-step active" id="bs1">
+          <div class="mini-label">Choose Date</div>
+          <div class="date-scroll" id="date-scroll"></div>
+          <div class="mini-label" style="margin-top:8px">Choose Time</div>
+          <div class="times-grid" id="times-grid"></div>
+        </div>
+        <div class="booking-step" id="bs2">
+          <div class="screen-arc">SCREEN</div>
+          <div class="seatmap" id="seatmap"></div>
+          <div class="seat-legend">
+            <div class="legend-row"><div class="legend-box" style="background:var(--surface2);border-color:rgba(255,255,255,0.1)"></div>Available</div>
+            <div class="legend-row"><div class="legend-box" style="background:var(--red);border-color:var(--red)"></div>Selected</div>
+            <div class="legend-row"><div class="legend-box" style="background:rgba(255,255,255,0.04);border-color:transparent;opacity:.4"></div>Taken</div>
+            <div class="legend-row"><div class="legend-box" style="background:rgba(255,200,50,0.12);border-color:rgba(255,200,50,0.3)"></div>Premium</div>
+          </div>
+        </div>
+        <div class="booking-step" id="bs3">
+          <div class="mini-label" style="margin-bottom:18px">Add Snacks & Drinks</div>
+          <div class="snacks-grid" id="snacks-grid"></div>
+        </div>
+        <div class="booking-step" id="bs4">
+          <div class="mini-label" style="margin-bottom:18px">Review Your Order</div>
+          <div class="summary-box" id="summary-box"></div>
+        </div>
+        <div class="booking-step" id="bs5">
+          <div class="success-wrap">
+            <div class="success-ring">🎬</div>
+            <div class="success-title">Booking Confirmed!</div>
+            <p class="success-sub">Your tickets are ready. See you at the cinema!</p>
+            <div class="ticket" id="ticket-out"></div>
+            <div style="margin-top:20px">
+              <button class="btn-red" style="width:auto;padding:13px 36px" onclick="closeModal();showPage('page-profile')">View My Tickets →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot" id="modal-foot">
+        <div>
+          <div class="foot-price" id="foot-price"></div>
+          <div class="foot-seats" id="foot-seats"></div>
+        </div>
+        <div style="display:flex;gap:10px">
+          <button class="btn-back-modal" id="btn-back" onclick="prevStep()">← Back</button>
+          <button class="btn-next-modal" id="btn-next" onclick="nextStep()">Continue →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

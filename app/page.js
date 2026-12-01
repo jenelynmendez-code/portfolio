@@ -25,7 +25,7 @@ const techs = ["html", "css", "js", "react", "next", "git"];
 
 const stats = [
   { icon: "calendar", value: "1+", label: "Years coding" },
-  { icon: "code", value: "4", label: "Projects built" },
+  { icon: "code", value: "3", label: "Projects built" },
   { icon: "grid", value: "9", label: "Technologies used" },
   { icon: "star", value: "100%", label: "Effort on every project" },
 ];
@@ -256,7 +256,7 @@ export default function Home() {
       {/* ---------- Skills ---------- */}
       <section className="wrap section center" id="skills">
         <p className="label">My skills</p>
-        <h2 className="title">Technologies I master</h2>
+        <h2 className="title">Technologies I know</h2>
         <ul className="bars">
           {skills.map((s) => (
             <li key={s.name} className="skill">

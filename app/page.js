@@ -58,7 +58,7 @@ const projects = [
   {
     title: "Manga Barcelona App Design",
     description: "A manga reading app I designed in Figma. It has a login page, library, search, history and settings screens.",
-    image: "/projects/manga-app.jpg",
+    image: "/projects/manga-app.png",
     link: "https://www.figma.com/proto/bFZHUqLWdn2huvgQtwQPnq/Mendez_Act-1?node-id=1-2&starting-point-node-id=13%3A12&t=S97Nzsc6r5kmmccz-1",
   },
   {
@@ -68,7 +68,9 @@ const projects = [
     link: "",
   },
 ];
-
+const figmaUrl =
+  "https://www.figma.com/proto/bFZHUqLWdn2huvgQtwQPnq/Mendez_Act-1?node-id=1-2&starting-point-node-id=13%3A12&t=S97Nzsc6r5kmmccz-1";
+const figmaEmbed = `https://www.figma.com/embed?embed_host=share&url=${encodeURIComponent(figmaUrl)}`;
 /* ---------- small icon helpers ---------- */
 const PAPER = "#2a0b11";
 
@@ -313,6 +315,21 @@ export default function Home() {
       </section>
 
       {/* ---------- Contact row ---------- */}
+            {/* ---------- Figma prototype ---------- */}
+      <section className="wrap section center" id="prototype">
+        <p className="label">Live prototype</p>
+        <h2 className="title">Manga Barcelona App Design</h2>
+        <div className="figma-frame">
+          <iframe
+            src={figmaEmbed}
+            title="Manga Barcelona App Design prototype"
+            allowFullScreen
+          />
+        </div>
+        <a className="btn ghost small" href={figmaUrl} target="_blank" rel="noreferrer">
+          Open in Figma <Icon name="arrow" />
+        </a>
+      </section>
       <section className="wrap contact-row" id="contact">
         <div>
           <p className="label">Let&apos;s work together</p>

@@ -59,7 +59,7 @@ const projects = [
     title: "Manga Barcelona App Design",
     description: "A manga reading app I designed in Figma. It has a login page, library, search, history and settings screens.",
     image: "/projects/manga-app.jpg",
-    link: "",
+    link: "https://www.figma.com/proto/bFZHUqLWdn2huvgQtwQPnq/Mendez_Act-1?node-id=1-2&starting-point-node-id=13%3A12&t=S97Nzsc6r5kmmccz-1",
   },
   {
     title: "CINEMAX Booking Site",

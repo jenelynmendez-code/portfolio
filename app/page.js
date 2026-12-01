@@ -46,14 +46,8 @@ const projects = [
         {
     title: "Burger Hauz",
     description: "A burger restaurant website with a hero section and a menu page. Deployed on Vercel.",
-    image: "/projects/burger-hauz-new.png",
+    image: "/projects/burger-hauz.png",
     link: "https://burgerhauz.vercel.app/",
-  },
-  {
-    title: "This portfolio",
-    description: "My personal site made with Next.js. The grid in the background lights up when you move your mouse.",
-    image: "/projects/portfolio.jpg",
-    link: "https://portfolio-livid-zeta-sf4enbos5l.vercel.app",
   },
   {
     title: "Manga Barcelona App Design",
